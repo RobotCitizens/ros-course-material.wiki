@@ -1,9 +1,9 @@
 ## Command-line Tutorial
 - Open new terminal
-     - `roscore`
+     - `roscore`  
 
 - Open another terminal
-     - `rostopic pub -r 10 /test std_msgs/String hello`
+     - `rostopic pub -r 10 /test std_msgs/String hello`  
 
 - Open new terminal
      - `rostopic list`
@@ -25,9 +25,11 @@
 
 ## TEST publisher
 - Open new terminal
-     - `roscore`
+     - `roscore`  
+
 - Open another terminal
-     - `rostopic echo /chatter`
+     - `rostopic echo /chatter`  
+
 - Open another terminal
      - `rosrun your_package publisher.py`
 
@@ -39,12 +41,14 @@
 ## TEST subscriber
 - Open new terminal
      - `roscore`
+
 - Open another terminal
      - `rosrun your_package subscriber.py`
+
 - Open another terminal
      - `rosrun your_package publisher.py`
 
-## Standard messages
+## ROS Standard messages
 - [wiki ROS std_msgs](http://wiki.ros.org/std_msgs)
 
 ## Custom messages
@@ -91,4 +95,27 @@
 - `cd ../..`
 - `catkin_make`
 - `rosmsg show your_package/Data`
+
+## Use custom message on ROSPy
+- `roscd your_package/src`
+     - --
+- `cp publisher.py your_publisher.py`
+- `gedit your_publisher.py`
+     - --
+- `cp subscriber.py your_subscriber.py`
+- `gedit your_subscriber.py`
+
+## TEST custom message on ROSPy
+- Open new terminal
+     - `roscore`
+
+- Open another terminal
+     - `rosrun your_package your_subscriber.py`
+
+- Open another terminal
+     - `rosrun your_package your_publisher.py`
+
+## Navigation message
+- [nav_msgs wiki ROS](http://wiki.ros.org/nav_msgs)
+
 
