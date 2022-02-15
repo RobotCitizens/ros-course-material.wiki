@@ -1,4 +1,4 @@
-## Command-line Tutorial
+## ROS topics command-line
 - Open new terminal
      - `roscore`  
 
