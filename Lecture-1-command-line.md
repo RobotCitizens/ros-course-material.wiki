@@ -26,5 +26,3 @@
 - `cd src/`
 - `catkin_create_pkg your_package rospy roscpp std_msgs`
 - `cd your_package/`
-
-
