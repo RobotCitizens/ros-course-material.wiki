@@ -1,4 +1,8 @@
-- [Lecture 1](https://github.com/RobotCitizens/ros-course-material/wiki/Lecture-1-command-line)
-- [Lecture 2](https://github.com/RobotCitizens/ros-course-material/wiki/Lecture-2-command-line)
-- Lecture 3
+## Lecture 1
+- [wiki](https://github.com/RobotCitizens/ros-course-material/wiki/Lecture-1-command-line)
+
+## Lecture 2
+- [wiki](https://github.com/RobotCitizens/ros-course-material/wiki/Lecture-2-command-line)
+
+## Lecture 3
 
