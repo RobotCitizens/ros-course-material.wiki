@@ -1,2 +1,3 @@
 - [slide](https://github.com/RobotCitizens/ros-course-material/blob/main/slide/ROS-3.pdf)
 - [command-line](https://github.com/RobotCitizens/ros-course-material/wiki/Lecture-3-command-line)
+- [code](https://github.com/RobotCitizens/ros-course-material/tree/main/code/lecture3)
