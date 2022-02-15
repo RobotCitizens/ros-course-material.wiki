@@ -10,6 +10,7 @@
 ## ROSPy Tutorial (server)
 - `roscd your_package/src`
 - `gedit server.py`
+     - [server.py](https://github.com/RobotCitizens/ros-course-material/blob/main/code/lecture3/server.py)
 - `chmod +x server.py`
 
 ## TEST server
@@ -25,6 +26,7 @@
 ## ROSPy Tutorial (client)
 - `roscd your_package/src`
 - `gedit client.py`
+     - [client.py](https://github.com/RobotCitizens/ros-course-material/blob/main/code/lecture3/client.py)
 - `chmod +x client.py`
 
 ## TEST client
@@ -67,8 +69,10 @@
 - `roscd your_package/src`
 - `cp server.py your_server.py`
 - `gedit your_server.py`
+     - [your_server.py](https://github.com/RobotCitizens/ros-course-material/blob/main/code/lecture3/your_server.py)
 - `cp client.py your_client.py`
 - `gedit your_client.py`
+     - [your_client.py](https://github.com/RobotCitizens/ros-course-material/blob/main/code/lecture3/your_client.py)
 
 ## TEST custom service on ROSPy
 - Open new terminal
