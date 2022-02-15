@@ -58,7 +58,37 @@
      <build_depend>message_generation</build_depend>
      <exec_depend>message_runtime</exec_depend>
      ```
-
-
-
+- `gedit CMakeLists.txt`
+     ```
+     find_package(catkin REQUIRED COMPONENTS
+        roscpp
+        rospy
+        std_msgs
+        message_generation
+     )
+     ```
+     ```
+     catkin_package(
+     #  INCLUDE_DIRS include
+     #  LIBRARIES your_package
+     #  CATKIN_DEPENDS roscpp rospy std_msgs
+     #  DEPENDS system_lib
+        CATKIN_DEPENDS message_runtime
+     )
+     ```
+     ```
+     add_message_files(
+       FILES
+       Data.msg
+     )
+     ```
+     ```
+     generate_messages(
+       DEPENDENCIES
+       std_msgs
+     )
+     ```
+- `cd ../..`
+- `catkin_make`
+- `rosmsg show your_package/Data`
 
