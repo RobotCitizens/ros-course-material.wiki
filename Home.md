@@ -1,3 +1,3 @@
 # Material for ROS course
-* **Slide**
+* [**Slide**](https://github.com/RobotCitizens/ros-course-material/wiki/Slide)
 * **Code**
