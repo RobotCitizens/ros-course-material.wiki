@@ -53,7 +53,12 @@
 - `cd msg/`
 - `gedit Data.msg`
 - `cd ..`
-- `gedit package.xml`
+- `gedit package.xml`  
+     ```
+     <build_depend>message_generation</build_depend>
+     <exec_depend>message_runtime</exec_depend>
+     ```
+
 
 
 
