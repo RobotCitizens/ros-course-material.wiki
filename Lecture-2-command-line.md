@@ -21,6 +21,7 @@
 ## ROSPy tutorial (publisher)
 - `roscd your_package/src`
 - `gedit publisher.py`
+     - [code](https://github.com/RobotCitizens/ros-course-material/blob/main/code/lecture2/publisher.py)
 - `chmod +x publisher.py`
 
 ## TEST publisher
@@ -36,6 +37,7 @@
 ## ROSPy tutorial (subscriber)
 - `roscd your_package/src`
 - `gedit subscriber.py`
+     - [code](https://github.com/RobotCitizens/ros-course-material/blob/main/code/lecture2/subscriber.py)
 - `chmod +x subscriber.py`
 
 ## TEST subscriber
@@ -101,9 +103,11 @@
      - --
 - `cp publisher.py your_publisher.py`
 - `gedit your_publisher.py`
+     - [code](https://github.com/RobotCitizens/ros-course-material/blob/main/code/lecture2/your_publisher.py)
      - --
 - `cp subscriber.py your_subscriber.py`
 - `gedit your_subscriber.py`
+     - [code](https://github.com/RobotCitizens/ros-course-material/blob/main/code/lecture2/your_subscriber.py)
 
 ## TEST custom message on ROSPy
 - Open new terminal
