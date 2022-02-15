@@ -1,0 +1,2 @@
+- slide
+- [command-line](https://github.com/RobotCitizens/ros-course-material/wiki/command-line-for-lecture-2)
