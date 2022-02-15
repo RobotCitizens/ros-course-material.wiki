@@ -62,3 +62,20 @@
 - `cd ../..`
 - `catkin_make`
 - `rossrv show your_package/Sum`
+
+## Use custom service on ROSpy
+- `roscd your_package/src`
+- `cp server.py your_server.py`
+- `gedit your_server.py`
+- `cp client.py your_client.py`
+- `gedit your_client.py`
+
+## TEST custom service on ROSPy
+- Open new terminal
+     - `roscore`
+
+- Open another terminal
+     - `rosrun your_package your_server.py`
+     
+- Open another terminal
+     - `rosrun your_package your_client.py`
