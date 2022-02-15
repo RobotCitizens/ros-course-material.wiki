@@ -1,2 +1,2 @@
 - [slide](https://github.com/RobotCitizens/ros-course-material/blob/main/slide/ROS-1.pdf)
-- [command-line](https://github.com/RobotCitizens/ros-course-material/wiki/command-line-for-lecture-1)
+- [command-line](https://github.com/RobotCitizens/ros-course-material/wiki/Lecture-1-command-line)
