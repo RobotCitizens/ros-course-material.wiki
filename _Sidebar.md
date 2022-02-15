@@ -1,1 +1,3 @@
-[**Home**](https://github.com/RobotCitizens/ros-course-material/wiki)
+- [Home](https://github.com/RobotCitizens/ros-course-material/wiki)
+- [Slide](https://github.com/RobotCitizens/ros-course-material/wiki/Slide)
+     - [Lecture 1](https://github.com/RobotCitizens/ros-course-material/wiki/Slide#lecture-1)
