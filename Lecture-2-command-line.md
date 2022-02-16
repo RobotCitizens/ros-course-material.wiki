@@ -59,6 +59,10 @@
 - `mkdir msg/`
 - `cd msg/`
 - `gedit Data.msg`
+     ```
+     string name
+     int64 id
+     ```
 - `cd ..`
 - `gedit package.xml`  
      ```
