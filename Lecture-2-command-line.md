@@ -17,6 +17,7 @@
 ## Setup your workspace
 - `echo 'source ~/tutorial_ws/devel/setup.bash' >> ~/.bashrc`
 - `source ~/.bashrc`
+- `rospack profile`
 
 ## ROSPy tutorial (publisher)
 - `roscd your_package/src`
