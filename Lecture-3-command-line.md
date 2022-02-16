@@ -1,11 +1,14 @@
 ## ROS services command-line
-- `roscore`
-- `rosservice list`
-- `rosservice info /rosout/get_loggers`
-- `rosservice node /rosout/get_loggers`
-- `rosservice type /rosout/get_loggers`
-- `rosservice find roscpp/GetLoggers`
-- `rosservice uri /rosout/get_loggers`
+- Open new terminal
+     - `roscore`
+
+- Open another terminal
+     - `rosservice list`
+     - `rosservice info /rosout/get_loggers`
+     - `rosservice node /rosout/get_loggers`
+     - `rosservice type /rosout/get_loggers`
+     - `rosservice find roscpp/GetLoggers`
+     - `rosservice uri /rosout/get_loggers`
 
 ## ROSPy Tutorial (server)
 - `roscd your_package/src`
