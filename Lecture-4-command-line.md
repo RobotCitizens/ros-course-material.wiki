@@ -50,6 +50,8 @@
 ### TurtleSim with ROSPy
 - `cd tutorial_ws/src`
 - `catkin_create_pkg turtlesim_test rospy std_msgs roscpp`
+- `cd ../`
+- `catkin_make`
 - `roscd turtlesim_test/src`
 - `rostopic info /turtle1/cmd_vel`
 - `rosmsg show geometry_msgs/Twist`
