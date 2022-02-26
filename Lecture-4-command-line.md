@@ -23,12 +23,12 @@
      - `rosservice info /turtle1/teleport_relative`
      - `rosparam list`
 
+### TurtleSim
+- `rosparam set /turtlesim/background_r 255`
+
 ### RQT
 - `sudo apt install -y ros-noetic-rqt ros-noetic-rqt-common-plugins`
 - `rqt`
-
-### TurtleSim
-- `rosparam set /turtlesim/background_r 255`
 
 ### Try it out!
 - Open new terminal
