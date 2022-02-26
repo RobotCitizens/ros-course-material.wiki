@@ -48,7 +48,7 @@
      - `rosrun turtlesim turtle_teleop_key`
 
 ### TurtleSim with ROSPy
-- `roscd tutorial_ws/src`
+- `cd tutorial_ws/src`
 - `catkin_create_pkg turtlesim_test rospy std_msgs roscpp`
 - `roscd turtlesim_test/src`
 - `rostopic info /turtle1/cmd_vel`
