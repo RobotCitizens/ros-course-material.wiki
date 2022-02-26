@@ -53,4 +53,28 @@
 - `rostopic info /turtle1/cmd_vel`
 - `rosmsg show geometry_msgs/Twist`
 - `gedit copy_that.py`
+     - [copy_that.py](https://github.com/RobotCitizens/ros-course-material/blob/main/code/lecture4/copy_that_step1.py)
+- `chmod +x copy_that.py`
 
+- Open new terminal
+     - `roscore`
+
+- Open another terminal
+     - `rosrun turtlesim turtlesim_node`
+
+- Open another terminal
+     - `rosrun turtlesim turtle_teleop_key`
+
+- Open another terminal
+     - `rosrun turtlesim_test copy_that.py`
+
+- `gedit copy_that.py`
+     - [copy_that.py](https://github.com/RobotCitizens/ros-course-material/blob/main/code/lecture4/copy_that_step2.py)
+
+- Go back to `rosrun turtlesim_test copy_that.py` terminal
+     - `rosrun turtlesim_test copy_that.py`
+
+- `rostopic info /turtle1/cmd_vel`
+- `rosmsg show geometry_msgs/Twist`
+- `gedit copy_that.py`
+     - [copy_that.py](https://github.com/RobotCitizens/ros-course-material/blob/main/code/lecture4/copy_that_step3.py)
