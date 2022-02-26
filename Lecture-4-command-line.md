@@ -70,10 +70,6 @@
 
 - `gedit copy_that.py`
      - [copy_that.py](https://github.com/RobotCitizens/ros-course-material/blob/main/code/lecture4/copy_that_step2.py)
-
-- Go back to `rosrun turtlesim_test copy_that.py` terminal
-     - `rosrun turtlesim_test copy_that.py`
-
 - `rostopic info /turtle1/cmd_vel`
 - `rosmsg show geometry_msgs/Twist`
 - `gedit copy_that.py`
