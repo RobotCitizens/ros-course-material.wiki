@@ -1,7 +1,7 @@
 ## Navigation & Mapping command-line
 
 ### Mapping
-- `sudo apt install ros-noetic-turtlebot3-slam ros-noetic-gmapping`
+- `sudo apt install ros-noetic-turtlebot3-slam ros-noetic-gmapping ros-noetic-map-server`
 
 ### Use SLAM with TurtleBot3 in Gazebo
 - Open Terminal
@@ -12,6 +12,9 @@
      - `roslaunch turtlebot3_slam turtlebot3_slam.launch slam_methods:=gmapping`
 - Open new Terminal
      - `roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch`
+
+- Open new Terminal (For save map)
+     - `rosrun map_server map_saver -f ~/map`
 
 ### TF2
 - Installation
