@@ -6,11 +6,11 @@
 ### Use SLAM with TurtleBot3 in Gazebo
 - Open Terminal
      - `roscore`
-- Open new Terminal
+- Open another Terminal
      - `roslaunch turtlebot3_gazebo turtlebot3_world.launch`
-- Open new Terminal
+- Open another Terminal
      - `roslaunch turtlebot3_slam turtlebot3_slam.launch slam_methods:=gmapping`
-- Open new Terminal
+- Open another Terminal
      - `roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch`
 
 - Open new Terminal (For save map)
@@ -27,10 +27,10 @@
      - Open Terminal
           - `roscore`
 
-     - Open new Terminal
+     - Open another Terminal
           - `roslaunch turtle_tf2 turtle_tf2_demo.launch`
 
-     - Open new Terminal
+     - Open another Terminal
           - `rviz`
 
 ### Use navigation with TurtleBot3 in Gazebo
