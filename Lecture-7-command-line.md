@@ -37,4 +37,11 @@
 - Installation
      - `sudo apt install ros-noetic-turtlebot3-navigation ros-noetic-dwa-local-planner`
 - Run
-     - `roslaunch turtlebot3_gazebo turtlebot3_world.launch`
+     - Open Terminal
+          - `roscore`
+
+     - Open another Terminal
+          - `roslaunch turtlebot3_gazebo turtlebot3_world.launch`
+
+     - Open another Terminal
+          - `roslaunch turtlebot3_navigation turtlebot3_navigation.launch map_file:=$HOME/map.yaml`
