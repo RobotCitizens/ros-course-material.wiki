@@ -63,3 +63,4 @@
 ### SSH installation
 - `sudo apt install openssh-server`
 - `ssh pi@localhost`
+- `ifconfig`
