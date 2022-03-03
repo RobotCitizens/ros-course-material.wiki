@@ -67,6 +67,8 @@
 
 ### MultipleNode
 #### Master (Computer)
+- `sudo apt install net-tools`
+- `ifconfig`
 - `export ROS_MASTER_URI=http://<master_ip>:11311`
 - `export ROS_IP=<master_ip>`
 
