@@ -64,3 +64,12 @@
 - `sudo apt install openssh-server`
 - `ssh pi@localhost`
 - `ifconfig`
+
+### MultipleNode
+#### Master (Computer)
+- `export ROS_MASTER_URI=http://<master_ip>:11311`
+- `export ROS_IP=<master_ip>`
+
+#### Slave (Raspberry Pi)
+- `export ROS_MASTER_URI=http://<master_ip>:11311`
+- `export ROS_IP=<slave_ip>`
