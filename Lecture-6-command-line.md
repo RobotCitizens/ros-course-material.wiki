@@ -59,3 +59,7 @@
 - `echo "source ~/ros_catkin_ws/install_isolated/setup.bash" >> ~/.bashrc`
 - `source ~/.bashrc`
 - `roscore`
+
+### SSH installation
+- `sudo apt install openssh-server`
+- `ssh pi@localhost`
