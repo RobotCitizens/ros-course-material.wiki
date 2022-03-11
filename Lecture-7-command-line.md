@@ -85,4 +85,5 @@
 - `roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch`
 - `rosrun tf2_tools echo.py map base_footprint`
 - `gedit location.csv`
+- `rosrun my_navigation my_navigation.py`
 
