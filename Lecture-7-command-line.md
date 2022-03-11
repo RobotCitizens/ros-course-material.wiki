@@ -48,3 +48,6 @@
 
      - Open another Terminal
           - `roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch`
+
+### Tuning Guide
+- [navguide.pdf](https://github.com/RobotCitizens/ros-course-material/blob/main/document/navguide.pdf)
