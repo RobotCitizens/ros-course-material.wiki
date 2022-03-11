@@ -64,9 +64,9 @@
 - `cd src/my_navigation/src`
 - `gedit my_navigation.py`
      - [my_navigation.py](https://github.com/RobotCitizens/ros-course-material/blob/main/code/lecture7/my_navigation.py)
-- `gedit location.csv`
-     - [my_navigation.py](https://github.com/RobotCitizens/ros-course-material/blob/main/code/lecture7/location.csv)
 - `chmod +x my_navigation.py`
+- `gedit location.csv`
+     - [location.csv](https://github.com/RobotCitizens/ros-course-material/blob/main/code/lecture7/location.csv)
 
 - Run
      - Open Terminal
