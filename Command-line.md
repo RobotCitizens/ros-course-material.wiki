@@ -12,3 +12,6 @@
 
 ## Lecture 5
 - [wiki](https://github.com/RobotCitizens/ros-course-material/wiki/Lecture-5-command-line)
+
+## Lecture 6
+- [wiki](https://github.com/RobotCitizens/ros-course-material/wiki/Lecture-6-command-line)
