@@ -45,3 +45,6 @@
 
      - Open another Terminal
           - `roslaunch turtlebot3_navigation turtlebot3_navigation.launch map_file:=$HOME/map.yaml`
+
+     - Open another Terminal
+          - `roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch`
