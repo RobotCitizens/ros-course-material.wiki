@@ -5,6 +5,7 @@
 - [Lecture 4](https://github.com/RobotCitizens/ros-course-material/wiki/Lecture-4)
 - [Lecture 5](https://github.com/RobotCitizens/ros-course-material/wiki/Lecture-5)
 - [Lecture 6](https://github.com/RobotCitizens/ros-course-material/wiki/Lecture-6)
+- [Lecture 7](https://github.com/RobotCitizens/ros-course-material/wiki/Lecture-7)
 
 ## [Slide](https://github.com/RobotCitizens/ros-course-material/wiki/Slide)
 ## [Command-line](https://github.com/RobotCitizens/ros-course-material/wiki/Command-line)
