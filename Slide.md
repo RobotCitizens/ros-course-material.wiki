@@ -10,3 +10,5 @@
 * [pdf](https://github.com/RobotCitizens/ros-course-material/blob/main/slide/ROS-5.pdf)
 ## Lecture 6
 * [pdf](https://github.com/RobotCitizens/ros-course-material/blob/main/slide/ROS-6.pdf)
+## Lecture 7
+* [pdf](https://github.com/RobotCitizens/ros-course-material/blob/main/slide/ROS-7.pdf)
