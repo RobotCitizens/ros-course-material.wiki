@@ -5,3 +5,4 @@
 - [Lecture 4](https://github.com/RobotCitizens/ros-course-material/wiki/Lecture-4)
 - [Lecture 5](https://github.com/RobotCitizens/ros-course-material/wiki/Lecture-5)
 - [Lecture 6](https://github.com/RobotCitizens/ros-course-material/wiki/Lecture-6)
+- [Lecture 6](https://github.com/RobotCitizens/ros-course-material/wiki/Lecture-7)
