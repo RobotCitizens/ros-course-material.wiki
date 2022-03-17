@@ -53,7 +53,7 @@
      - `rosrun my_ros_opencv get_image.py`
 
 ### OpenCV DNN with DarkNet
-- `sudo apt install python3-pip` _(*optional)_
+- `sudo apt install python3-pip` _*optional_
 - `pip3 install imutils`
 - `roscd my_ros_opencv`
 - `mkdir yolo`
