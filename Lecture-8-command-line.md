@@ -52,4 +52,14 @@
 - Open another Terminal
      - `rosrun my_ros_opencv get_image.py`
 
-
+### OpenCV DNN with DarkNet
+- `sudo apt install python3-pip` _(*optional)_
+- `pip3 install imutils`
+- `roscd my_ros_opencv`
+- `mkdir yolo`
+- `cd yolo`
+- `wget https://gitlab.com/nptttn/file-sharing/-/raw/main/hand-yolov3-tiny.cfg`
+- `wget https://gitlab.com/nptttn/file-sharing/-/raw/main/hand-yolov3-tiny_last.weights`
+- `cd ../src`
+- `gedit opencv_dnn.py`
+     - [opencv_dnn.py](https://gitlab.com/nptttn/file-sharing/-/raw/main/opencv_dnn.py)
