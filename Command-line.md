@@ -21,3 +21,6 @@
 
 ## Lecture 8
 - [wiki](https://github.com/RobotCitizens/ros-course-material/wiki/Lecture-8-command-line)
+
+## Lecture 9
+- [wiki](https://github.com/RobotCitizens/ros-course-material/wiki/Lecture-9-command-line)
