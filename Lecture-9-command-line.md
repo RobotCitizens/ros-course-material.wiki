@@ -26,14 +26,57 @@
 - `roslaunch panda_moveit_config demo.launch`
 
 ### MoveIt setup assistant
-- ``
-- ``
-- ``
-- ``
-- ``
-- ``
-- ``
-- ``
-- ``
-- ``
+- `cd tutorial_ws/src/`
+- `git clone https://github.com/ros-industrial/kuka_experimental.git`
+- `cd ..`
+- `catkin_make`
+- `roslaunch moveit_setup_assistant setup_assistant.launch`
+- `cd tutorial_ws/`
+- `catkin_make`
+- `rospack profile`
+- `roslaunch kuka_moveit demo.launch`
 
+### MoveIt Commander Scripting
+- `roslaunch panda_moveit_config demo.launch`
+- `rosrun moveit_commander moveit_commander_cmdline.py`
+     ```
+     > use panda_arm 
+     ```
+     ```
+     > current
+     ```
+     ```
+     > rec c
+     ```
+     ```
+     > c
+     ```
+     ```
+     > goal = c
+     ```
+     ```
+     > goal[0] = 0.2
+     ```
+     ```
+     > go goal
+     ```
+     ```
+     > goal[0] = 0.2
+     ```
+     ```
+     > goal[1] = 0.2
+     ```
+     ```
+     > plan goal
+     ```
+     ```
+     > execute
+     ```
+     ```
+     > quit
+     ```
+
+### Move Group Python Interface
+- `roslaunch panda_moveit_config demo.launch`
+- `rosrun moveit_tutorials move_group_python_interface_tutorial.py`
+     
