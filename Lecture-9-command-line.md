@@ -79,4 +79,4 @@
 ### Move Group Python Interface
 - `roslaunch panda_moveit_config demo.launch`
 - `rosrun moveit_tutorials move_group_python_interface_tutorial.py`
-     
+     [move_group_python_interface_tutorial.py](https://github.com/RobotCitizens/ros-course-material/blob/main/code/lecture9/move_group_python_interface_tutorial.py)
