@@ -10,4 +10,5 @@
 - `cd ~/tutorial_ws/src`
 - `git clone https://github.com/PRBonn/agribot`
 - `cd ..`
+- `sudo apt install ros-noetic-robot-localization`
 - `catkin_make`
