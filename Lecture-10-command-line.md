@@ -12,3 +12,4 @@
 - `cd ..`
 - `sudo apt install ros-noetic-robot-localization`
 - `catkin_make`
+- `roslaunch agribot_gazebo agribot_farm.launch`
