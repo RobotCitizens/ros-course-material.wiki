@@ -12,4 +12,8 @@
 - `cd ..`
 - `sudo apt install ros-noetic-robot-localization`
 - `catkin_make`
+- `vim src/agribot/agribot_gazebo/launch/agribot_farm.launch`
+     ```
+      <param name="robot_description" command="rosrun xacro xacro '$(find agribot_control)/urdf/agribot.xacro'"/>
+     ```
 - `roslaunch agribot_gazebo agribot_farm.launch`
