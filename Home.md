@@ -8,3 +8,4 @@
 - [Lecture 7](https://github.com/RobotCitizens/ros-course-material/wiki/Lecture-7)
 - [Lecture 8](https://github.com/RobotCitizens/ros-course-material/wiki/Lecture-8)
 - [Lecture 9](https://github.com/RobotCitizens/ros-course-material/wiki/Lecture-9)
+- [Lecture 11](https://github.com/RobotCitizens/ros-course-material/wiki/Lecture-11)
